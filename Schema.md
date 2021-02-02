@@ -8,6 +8,8 @@
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
+* index username, unique: true
+* index email, unique: true
+* index session_token, unique: true
 
 
