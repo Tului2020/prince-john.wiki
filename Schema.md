@@ -25,3 +25,16 @@
 * index ticker, unique: true
 * price_history will point to a JSON file
 
+
+# User_Stock
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key|
+| user_id| integer |not null|
+| stock_id | integer |not null| 
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index ticker, unique: true
+* price_history will point to a JSON file
+
