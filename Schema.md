@@ -1,5 +1,5 @@
 # Users
 | column name | data type | details |
-| --- | --- | ---|
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| id | integer | not null, primary key|
+| username| List all new or modified files |
+| email | Show file differences that haven't been staged |
