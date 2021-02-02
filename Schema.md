@@ -17,13 +17,11 @@
 |---|---|---|
 | id | integer | not null, primary key|
 | ticker| string |not null, indexed, unique|
-| stock_id | integer |not null, unique|
-| password_digest | string | not null |
-| session_token | string | not null, indexed, unique |
+| price_history | string |not null, unique| 
+| company | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index username, unique: true
-* index email, unique: true
-* index session_token, unique: true
+* index ticker, unique: true
+
 
