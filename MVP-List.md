@@ -1,1 +1,1 @@
-//
+PrinceJohn (Robinhood Clone) is a platform for trading stocks and cryptocurrencies. Users can sign up, look up stocks by their ticker, see past prices (up to 5 years). It is a great tool for people who are starting out personally or professionally. 
