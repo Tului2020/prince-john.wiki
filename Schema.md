@@ -35,6 +35,3 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* index ticker, unique: true
-* price_history will point to a JSON file
-
