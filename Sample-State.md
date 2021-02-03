@@ -18,7 +18,7 @@
 
      errors:{ 
       login: [ 'Incorrect username/password combination' ],
-      chirpForm: [ 'limit price is too high' ] },
+      limitOrder: [ 'limit price is too high' ] },
 
      session: { currentUserId: 2 } }
 
