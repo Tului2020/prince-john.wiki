@@ -6,7 +6,7 @@ PrinceJohn (Robinhood Clone) is a platform for trading stocks and cryptocurrenci
 ### 2. New account creation, login, and guest/demo login (02/11/2021 2 days)
 * Users can sign up, sign in, log out
 * Users can't use features without logging in
-### 3. User portfolio.(02/13/2021, 2 days)
+### 3. User portfolio (02/13/2021, 2 days)
 * Users are given seed cash of $10,000.00
 * Users can buy, sell, watch stocks of their choosing
 ### 4. Limit calls (02/14/2021, 1 days)
