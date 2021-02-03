@@ -1,7 +1,7 @@
 Welcome to PrinceJohn wiki!
 
 # PrinceJohn Design Documents
-
+[PrinceJohn Live](https://github.com/Tului2020/prince-john/wiki/)
 * [MVP List](https://github.com/Tului2020/prince-john/wiki/MVP-List)
 * [Schema](https://github.com/Tului2020/prince-john/wiki/Schema)
 * [Sample State](https://github.com/Tului2020/prince-john/wiki/Sample-State)
