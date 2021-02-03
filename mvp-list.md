@@ -9,6 +9,7 @@ PrinceJohn (Robinhood Clone) is a platform for trading stocks and cryptocurrenci
 ### 3. User portfolio (02/13/2021, 2 days)
 * Users are given seed cash of $10,000.00
 * Users can buy, sell, watch stocks of their choosing
+* Pattern-day trading rules are enforced
 ### 4. Limit calls (02/14/2021, 1 days)
 * Users can buy and sell shares at a given price.
 * Limit calls expire after a specified amount of time
