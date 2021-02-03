@@ -11,7 +11,7 @@
       '2': { id: 2, username: 'nostradamus' } },
 
      user_stocks: { 
-      '1': { user_id: 1, stock_id: 2 },
+      '1': { user_id: 1, stock_id: 1 },
       '2': { user_id: 1, stock_id: 3 },
       '3': { user_id: 2, stock_id: 2 },
       '4': { user_id: 2, stock_id: 3 } },
