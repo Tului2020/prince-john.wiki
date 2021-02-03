@@ -11,7 +11,7 @@ PrinceJohn (Robinhood Clone) is a platform for trading stocks and cryptocurrenci
 * Users can buy, sell, watch stocks of their choosing
 ### 4. Limit calls (02/14/2021, 1 days)
 * Users can buy and sell shares at a given price. 
-### 5. News(02/15/2021, 1 day)
+### 5. News (02/15/2021, 1 day)
 * News related to a company can be found under their show page
 ### 6. Referral Program (02/17/2021, 2 day)
 * Users can refer other people to join PrinceJohn
