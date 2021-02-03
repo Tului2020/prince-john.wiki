@@ -1,44 +1,58 @@
 ```js
 {
   entities: {
-    chirps: {
+    stocks: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        ticker: "TYME",
+        description: "Tyme Technologies, Inc.",
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        ticker: "QYLD",
+        description: "ETF that tracks Nasdaq 100 stocks",
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        ticker: "UAL",
+        description: "United Airlines Holdings, Inc.",
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      1: {
+        id: 1,
+        username: "crazystocker",       
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        username: "nostradamus"
       }
     },
   },
-  ui: {
-    loading: true/false,
-    modal: true/false
+  user_stocks {
+      1: {
+        user_id: 1,
+        stock_id: 2
+    },
+      2: {
+        user_id: 1,
+        stock_id: 3
+    },
+      3: {
+        user_id: 2,
+        stock_id: 2
+    },
+      4: {
+        user_id: 2,
+        stock_id: 3
+    }
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
 ```
 
