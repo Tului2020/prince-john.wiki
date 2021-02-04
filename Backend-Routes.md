@@ -4,5 +4,5 @@ namespace :api, defaults: { format: :json } do
     resources :stocks, only: [:index, :show]
   end
 
-  root to: 'static_pages#root'
+root to: 'static_pages#root'
 ```
