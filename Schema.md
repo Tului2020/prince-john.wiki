@@ -11,7 +11,9 @@
 * index username, unique: true
 * index email, unique: true
 * index session_token, unique: true
-* has_many association with user_stocks table on user_id
+* has_many (user_stocks) association with user_stocks table on user_id
+* has_many (stocks) association through: user_stocks, source: stock
+
 
 # stocks
 | column name | data type | details |
@@ -24,7 +26,8 @@
 
 * index ticker, unique: true
 * price history will be requested from an external source 
-* has_many association with user_stocks table on stock_id
+* has_many (user_stocks) association with user_stocks table on stock_id
+* has_many (owners) association through: user_stocks, source: user
 
 # user_stocks
 | column name | data type | details |
@@ -36,5 +39,5 @@
 | updated_at | datetime | not null |
 * user_id is a foreign key that will be used to join with users table
 * stock_id is a foreign key that will be used to join with stocks table
-* belongs_to association with users table on user_id
-* belongs_to association with stocks table on stock_id
+* belongs_to (user) association with users table on user_id
+* belongs_to (stock) association with stocks table on stock_id
