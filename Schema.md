@@ -25,7 +25,7 @@
 * Price history will be requested from an external source 
 
 
-# User_Stock
+# user_stock
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
@@ -33,4 +33,5 @@
 | stock_id | integer |not null| 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
+* user_id is a foreign key that will be used to join with users table
+* stock_id is a foreign key that will be used to join with stocks table
