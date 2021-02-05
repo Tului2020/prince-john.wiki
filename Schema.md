@@ -1,4 +1,4 @@
-# Users
+# users
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
@@ -12,7 +12,7 @@
 * index email, unique: true
 * index session_token, unique: true
 
-# Stocks
+# stocks
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
@@ -25,7 +25,7 @@
 * Price history will be requested from an external source 
 
 
-# user_stock
+# user_stocks
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key|
