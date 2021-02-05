@@ -15,12 +15,17 @@
       '2': { user_id: 1, stock_id: 3 },
       '3': { user_id: 2, stock_id: 2 },
       '4': { user_id: 2, stock_id: 3 } },
+   }, 
 
-     errors:{ 
-      login: [ 'Incorrect username/password combination' ],
-      limitOrder: [ 'limit price is too high' ] },
+   errors:{ 
+   login: [ 'Incorrect username/password combination' ],
+   limitOrder: [ 'limit price is too high' ] },
+   
 
-     session: { currentUserId: 2 } } }
+   session: { currentUserId: 2 },
+
+   ui: {}
+}
 
 ```
 
