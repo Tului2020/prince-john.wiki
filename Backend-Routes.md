@@ -2,15 +2,15 @@
 * `GET /` `StaticPagesController#root` 
 
 # API Endpoints
-# `users`
+## `users`
 * `POST /api/users` - sign up user
 * `PATCH /api/users/:id` - update user information
 * `DELETE /api/users/:id` - delete user
 
-# `session`
+## `session`
 * `POST /api/session` - sign in user
 * `DELETE /api/session` - sign out user
 
-# `stocks`
+## `stocks`
 * `GET /api/stocks` - get all stocks
 * `GET /api/stocks/:id` - get info on a specific stock
