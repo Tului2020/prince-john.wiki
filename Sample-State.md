@@ -20,7 +20,7 @@
       login: [ 'Incorrect username/password combination' ],
       limitOrder: [ 'limit price is too high' ] },
 
-     session: { currentUserId: 2 } }
+     session: { currentUserId: 2 } } }
 
 ```
 
