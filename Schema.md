@@ -15,14 +15,14 @@
 * has_many (stocks) association through: user_stocks, source: stock
 
 
-# stocks
+# `stocks`
 | column name | data type | details |
 |---|---|---|
-| id | integer | not null, primary key|
-| ticker| string |not null, indexed, unique|
-| company | string | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key|
+| `ticker`| string |not null, indexed, unique|
+| `company` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index ticker, unique: true
 * price history will be requested from an external source 
