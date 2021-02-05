@@ -5,16 +5,15 @@
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/users/:userId`
-  + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
++ `/`
+  + `StockIndex`
+    + `StockIndexItem`
+  + `NewsIndex`
+    + `NewsIndexItem`
++ `/stocks/:stockId`
+  + `StockShow`
+    + `News`
+      + `NewsItem`
+
+
+* `/` will be a splash page, if not logged in, and a feed page, if logged in.
