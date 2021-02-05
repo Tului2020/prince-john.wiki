@@ -24,7 +24,10 @@
 
    session: { currentUserId: 2 },
 
-   ui: {}
+   ui: {
+      loading: true/false,
+      modal: true/false
+   }
 }
 
 ```
