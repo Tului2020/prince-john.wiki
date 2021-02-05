@@ -11,10 +11,10 @@
       '2': { id: 2, username: 'nostradamus' } },
 
      userStocks: { 
-      '1': { user_id: 1, stock_id: 1 },
-      '2': { user_id: 1, stock_id: 3 },
-      '3': { user_id: 2, stock_id: 2 },
-      '4': { user_id: 2, stock_id: 3 } },
+      '1': { user_id: 1, stock_id: 1, amount: 100 },
+      '2': { user_id: 1, stock_id: 3, amount: 100 },
+      '3': { user_id: 2, stock_id: 2, amount: 100 },
+      '4': { user_id: 2, stock_id: 3, amount: 100 } }
    }, 
 
    errors:{ 
