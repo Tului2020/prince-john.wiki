@@ -11,10 +11,10 @@
       '2': { id: 2, username: 'nostradamus', balance: 10000 } },
 
      userStocks: { 
-      '1': { user_id: 1, stock_id: 1, amount: 100, unit_price: 10.05 },
-      '2': { user_id: 1, stock_id: 3, amount: 100, unit_price: 44 },
-      '3': { user_id: 2, stock_id: 2, amount: 100, unit_price: 22.5 },
-      '4': { user_id: 2, stock_id: 3, amount: 100, unit_price: 42.5 } }
+      '1': { userId: 1, stockId: 1, amount: 100, unitPrice: 10.05 },
+      '2': { userId: 1, stockId: 3, amount: 100, unitPrice: 44 },
+      '3': { userId: 2, stockId: 2, amount: 100, unitPrice: 22.5 },
+      '4': { userId: 2, stockId: 3, amount: 100, unitPrice: 42.5 } }
    }, 
 
    errors:{ 
