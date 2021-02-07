@@ -8,6 +8,7 @@
 + `/`
   + `StockIndex`
     + `StockIndexItem`
+  + `DashBoard`
   + `NewsIndex`
     + `NewsIndexItem`
 + `/stocks/:stockId`
