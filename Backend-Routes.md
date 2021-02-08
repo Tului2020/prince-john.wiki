@@ -14,3 +14,7 @@
 ## `stocks`
 * `GET /api/stocks` - get all stocks
 * `GET /api/stocks/:id` - get info on a specific stock
+
+## `user_stocks`
+* `POST /api/user_stocks/` - buy stock
+* `DELETE /api/user_stocks/:id` - cancel order
