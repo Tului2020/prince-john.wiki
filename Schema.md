@@ -13,7 +13,6 @@
 * index `email, unique: true`
 * index `session_token, unique: true`
 * `has_many :user_stocks` association with `user_stocks` table on `user_id`
-* `has_many :stocks` association `through: user_stocks`, `source: stock`
 
 
 # `user_stocks`
