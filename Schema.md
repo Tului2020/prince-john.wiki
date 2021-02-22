@@ -15,7 +15,7 @@
 * `has_many :user_stocks` association with `user_stocks` table on `user_id`
 
 
-# `user_stocks`
+# `stocks`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key|
