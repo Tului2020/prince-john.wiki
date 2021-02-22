@@ -12,8 +12,8 @@
 * index `username, unique: true`
 * index `email, unique: true`
 * index `session_token, unique: true`
-* `has_many :stocks` association with `user_stocks` table on `user_id`
-
+* `has_many :stock_history` association with `stocks` table on `user_id`
+* `current_stocks` gets all stocks owned currently
 
 # `stocks`
 | column name | data type | details |
